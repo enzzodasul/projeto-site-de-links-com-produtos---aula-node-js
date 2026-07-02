@@ -12,3 +12,12 @@ if (idade >= 18) {
 } else {
   console.log(`${nome}, cadastro negado.`);
 }
+
+let usuario = ({
+    "nome":"carlos",
+    "email":"carlos@gmail.com",
+    "idade":17,
+    "ativo":true,
+});
+
+console.log("olá, " + usuario.nome + "!\n" +  "/n seus dados cadastrados são: /n" + JSON.stringify(usuario));
